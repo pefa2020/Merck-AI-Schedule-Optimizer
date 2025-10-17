@@ -1,0 +1,22 @@
+# Core AI and NLP Dependencies
+langchain
+langchain-google-genai
+
+# Web Framework (FastAPI)
+fastapi
+uvicorn
+
+# Database Dependencies
+sqlalchemy
+psycopg2-binary
+
+# Data Processing
+pandas
+
+# NLP Processing
+spacy
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.5.0/en_core_web_sm-3.5.0.tar.gz
+
+# Additional Utilities
+holidays
+python-multipart

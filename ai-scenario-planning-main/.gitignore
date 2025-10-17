@@ -1,0 +1,52 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# testing
+coverage
+
+# next.js
+.next/
+out/
+build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# local env files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# turbo
+.turbo
+
+.env
+.vercel
+.vscode
+.env*.local
+
+# Java Dependencies
+MPXJ_VERSION=10.12.0
+SPRING_BOOT_VERSION=latest
+JACKSON_DATABIND_VERSION=2.15.0
+HTTPCLIENT5_VERSION=5.2
+
+# Python Dependencies
+PYTHON_PACKAGES="langchain langchain-google-genai fastapi uvicorn sqlalchemy psycopg2-binary pandas spacy holidays python-multipart"
+
+# SpaCy Language Model
+SPACY_MODEL=en_core_web_sm
+venv/
+__pycache__/

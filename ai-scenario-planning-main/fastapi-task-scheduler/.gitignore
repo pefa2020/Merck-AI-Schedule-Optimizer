@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# FastAPI uploads (e.g. user-uploaded files, temp files)
+uploads/
+temp/
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Pytest and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python virtualenv
+venv/
+.venv/
+
+# VS Code config
+.vscode/
+.history/
+
+# macOS
+.DS_Store
+
+# Pycharm
+.idea/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
